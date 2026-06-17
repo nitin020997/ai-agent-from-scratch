@@ -1,0 +1,8 @@
+# Core dependency: the official Anthropic Python SDK.
+# Use a recent version — Opus 4.8, adaptive thinking, and the streaming
+# helpers used here all require an up-to-date SDK. `pip install -U anthropic`.
+anthropic>=0.40
+
+# Optional convenience: load ANTHROPIC_API_KEY from a local .env file.
+# The agent works fine without it if the key is already in your environment.
+python-dotenv>=1.0
